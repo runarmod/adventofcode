@@ -10,6 +10,9 @@ import contextlib
 import datetime
 import os
 import re
+import shlex
+import shutil
+import subprocess
 import sys
 import webbrowser
 
@@ -152,8 +155,15 @@ def main(args: list[str] | None = None):
 
     # Open VS Code
     if args.c:
-        print(f"{Fore.GREEN}Opening VS Code!")
-        os.system(f"code {path}")
+        if code := shutil.which("code"):
+            print(f"{Fore.GREEN}Opening VS Code!")
+            subprocess.run([code, path], check=False)
+        elif shell := shutil.which(os.environ.get("SHELL", "")):
+            # Interactive shell, so `code` can be an alias from e.g. .bashrc
+            print(f"{Fore.GREEN}Opening VS Code!")
+            subprocess.run([shell, "-ic", f"code {shlex.quote(path)}"], check=False)
+        else:
+            print(f"{Fore.RED}`code` not found in PATH. Continuing...")
 
     # Make inputfile
     if not os.path.exists(inputPath := os.path.join(path, "input.txt")) or args.f:
