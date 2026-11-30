@@ -1,7 +1,5 @@
 # Advent of Code
 
-[![wakatime](https://wakatime.com/badge/user/4196dd87-492b-41f6-b435-4745a3d9200d/project/e525481b-ae87-4c3d-8306-fdc04898c825.svg)](https://wakatime.com/badge/user/4196dd87-492b-41f6-b435-4745a3d9200d/project/e525481b-ae87-4c3d-8306-fdc04898c825)
-
 This repository contains of all of my code from [advent of code](https://adventofcode.com/).
 
 The project uses [uv](https://docs.astral.sh/uv/). Run `uv sync` to install the dependencies and the helper package (a uv workspace member in `package/`). Use the `config` command to set the needed variables (`uv run aoc-utils config`). There are some utility commands/functions which can be used to download all inputs, update the stars in the README, and sending answers to the aoc website.
