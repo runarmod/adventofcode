@@ -150,10 +150,10 @@ def main(args: list[str] | None = None):
     missing = missing_config()
     if args.repo_path:
         set_repo_path(args.repo_path)
-        print(f"{Fore.GREEN}repo_path set to {args.repo_path}")
+        print(f"{Fore.GREEN}repo_path set to {get_repo_path()}")
     elif args.template_path:
         set_template_path(args.template_path)
-        print(f"{Fore.GREEN}template_path set to {args.template_path}")
+        print(f"{Fore.GREEN}template_path set to {get_template_path()}")
     elif args.cookie:
         set_cookie(args.cookie)
         print(f"{Fore.GREEN}cookie set to {args.cookie}")
