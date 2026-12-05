@@ -144,6 +144,7 @@ def networkx_from_grid[T](
     for x, y in itertools.product(range(w), range(h)):
         if grid[y][x] not in passable_chars:
             continue
+        G.add_node((x, y))
         for nx, ny in neighbors4_inside((x, y), (range(w), range(h))):
             if grid[ny][nx] not in passable_chars:
                 continue
