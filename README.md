@@ -8,7 +8,7 @@ The project uses [uv](https://docs.astral.sh/uv/). Run `uv sync` to install the 
 
 <!-- START STATS -->
 ```py
-[2026]  8* / 24*
+[2026] 10* / 24*
 [2025] 24* / 24*
 [2024] 50* / 50*
 [2023] 50* / 50*
@@ -21,7 +21,7 @@ The project uses [uv](https://docs.astral.sh/uv/). Run `uv sync` to install the 
 [2016] 50* / 50*
 [2015] 50* / 50*
 
-Total stars: 532*
+Total stars: 534*
 ```
 <!-- END STATS -->
 
